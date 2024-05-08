@@ -1,11 +1,37 @@
-Welcome to the Budget Buddy Development Team! Here is the Developer Documentation to fill you in on the work that has been done thus far. 
+# Budget Buddy Schema
 
-1.Overview
-Budget Buddy is a convenient place for a user's basic weekly financial data designed in Thunkable. It offers a budget as a recommendation for expenses a user may have in the span of a week. Using an Open AI API key, we are able to quickly give the user a budget for the current week. The following Sunday, identified with a cloud function, the budget resets and the user is prompted with a NPS screen. Our goal is to provide an easy to navigate Golden Path for our users to 
+Budget Buddy is hosted on Firebase and utilizes a NoSQL database to store user-specific data and transaction details. Each user is uniquely identified within the Realtime Database by a user ID. User data is organized as JSON objects under the respective user IDs, allowing for efficient retrieval and management of financial information.
 
-2.Getting Started
-3.Firebase RTDB
-4.API Documentation
-5.Cloud Function Documentation
-6.Software Use Examples
+## User Profile
 
+The user profile contains essential information about each user, including personal details and financial metrics:
+
+```json
+{
+  "<user_id>": {
+    "name": "John Doe",
+    "phoneNumber": "+1234567890",
+    "email": "johndoe@example.com",
+    "image": "https://example.com/profile.jpg",
+    "income": 50000,
+    "checking": 2500,
+    "saving": 10000,
+    "total": 12500,
+    "nps": 8.5,
+    "transactions": [
+      "1": {
+        "account": "checking",
+        "amount": 50,
+        "date": "May 5, 2024",
+        "name": "entertainment"
+      },
+      "2": {
+        "account": "saving",
+        "amount": 1000,
+        "date": "May 7th, 2024",
+        "name": "medical"
+      },
+      // Additional transactions...
+    ]
+  }
+}
