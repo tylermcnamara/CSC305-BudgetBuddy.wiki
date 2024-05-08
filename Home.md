@@ -18,10 +18,16 @@ Introducing Budget Buddy: the premiere OpenAI-powered budgeting software.
 
 ## Who is Budget Buddy For?
 
+Budget Buddy is for college students.
+
 <a name="problem"/>
 
 ## What Problem Does Budget Buddy Solve?
 
+Budget Buddy simplifies budgeting with AI help.
+
 <a name="how"/>
 
 ## How Does Budget Buddy Solve Those Problems?
+
+Budget Buddy integrates OpenAI API.
