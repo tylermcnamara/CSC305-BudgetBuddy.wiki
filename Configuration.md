@@ -16,42 +16,66 @@
 
 ## Landing
 
+![Landing](https://i.imgur.com/XOYXuKD.png)
+
 <a name="login"/>
 
 ## Login
 
 <a name="signup"/>
 
+![Login](https://i.imgur.com/lh4oyvY.png)
+
 ## Signup
 
 <a name="setup"/>
+
+![Signup](https://i.imgur.com/xlXZWZP.png)
 
 ## Setup
 
 <a name="welcome"/>
 
+![Setup](https://i.imgur.com/bw5Vr6U.png)
+
 ## Welcome
+
+![Welcome](https://i.imgur.com/jjFY5VE.png)
 
 <a name="transaction"/>
 
 ## Transaction
 
+![Transaction](https://i.imgur.com/fb6ZqPF.png)
+
 <a name="budget"/>
 
 ## Budget
+
+![Budget Empty](https://i.imgur.com/FcRFdYj.png)
+
+![Budget Full](https://i.imgur.com/2l3quD4.png)
 
 <a name="subscription"/>
 
 ## Subscription
 
+![Subscription](https://i.imgur.com/vLdxQZL.png)
+
 <a name="insight"/>
 
 ## Insight
+
+![Insight](https://i.imgur.com/Teww2jP.png)
 
 <a name="setting"/>
 
 ## Setting
 
+![Setting](https://i.imgur.com/INb3mpz.png)
+
 <a name="NPS"/>
 
 ## NPS
+
+![NPS](https://i.imgur.com/CrtowkR.png)
