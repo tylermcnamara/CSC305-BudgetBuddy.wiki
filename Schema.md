@@ -1,6 +1,17 @@
-# Budget Buddy Schema
 
-Budget Buddy is hosted on Firebase and utilizes a NoSQL database to store user-specific data and transaction details. Each user is uniquely identified within the Realtime Database by a user ID. User data is organized as JSON objects under the respective user IDs, allowing for efficient retrieval and management of financial information.
+## Contents
+1. <a href="#schema">Schema Overview</a>
+2. <a href="#profile">User Profile</a>
+2. <a href="#profields">Profile Fields</a>
+2. <a href="#transfields">Transaction Fields</a>
+
+<a name="schema"/>
+
+## Budget Buddy Schema
+
+Budget Buddy is hosted on Firebase and utilizes a NoSQL database to store user-specific data and transaction details. Each user is uniquely identified within the Realtime Database by a user ID. User data is organized as unnstructured JSON objects under the respective user IDs, allowing for efficient retrieval and management of financial information.
+
+<a name="profile"/>
 
 ## User Profile
 
@@ -46,7 +57,9 @@ The user profile contains essential information about each user, including perso
 }
 ```
 
-## User Profile Fields
+<a name="profields"/>
+
+## Profile Fields
 * **name:** User's full name
 * **phoneNumber:** User's phone number
 * **email:** User's email address
@@ -59,7 +72,9 @@ The user profile contains essential information about each user, including perso
 * **transaction:** Array of transaction objects
 * **subscription:** Array of subscription objects
 
-## Transaction and Subscription Fields
+<a name="Transfields"/>
+
+## Transaction Fields
 * **number label:** Unique identifier for the transaction/subscription (auto-incremented)
 * **account:** Account charged in transaction
 * **amount:** Transaction amount (taken from account)
