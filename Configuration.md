@@ -83,6 +83,10 @@
 
 ![Budget Blocks](https://i.imgur.com/lEdG73K.png)
 
+# Graph/OpenAPI Connection
+
+![GraphOpenAIConnection](https://i.imgur.com/o9txUfO.png)
+
 <a name="subscription"/>
 
 ## Subscription
@@ -96,6 +100,7 @@
 ## Insight
 
 ![Insight](https://i.imgur.com/Teww2jP.png)
+
 ![InsightBlocks](https://i.imgur.com/kKEszU9.png)
 
 <a name="setting"/>
