@@ -20,6 +20,8 @@
 
 ![LandingBlocks](https://i.imgur.com/MUcfIyC.png)
 
+The initial screen that welcomes users, encouraging them to log in or sign up.
+
 <a name="login"/>
 
 ## Login
@@ -27,6 +29,8 @@
 ![Login](https://i.imgur.com/lh4oyvY.png)
 
 ![LoginBlocks](https://i.imgur.com/yPcMB4m.png)
+
+Enables existing users to authenticate and access their accounts securely by entering their credentials
 
 <a name="signup"/>
 
@@ -36,22 +40,27 @@
 
 ![SignupBlocks](https://i.imgur.com/DTrTXgP.png)
 
+Enables new users to create a Budget Buddy account by entering an email and creating a password.
 
 <a name="setup"/>
 
 ## Setup
 
-<a name="welcome"/>
-
 ![Setup](https://i.imgur.com/bw5Vr6U.png)
 
 ![SetupBlocks](https://i.imgur.com/2r2Q7HT.png)
+
+Prompts users to setup their account and collect information about them. Users must enter their full name, phone number, and annual income.
+
+<a name="welcome"/>
 
 ## Welcome
 
 ![Welcome](https://i.imgur.com/jjFY5VE.png)
 
 ![WelcomeBlocks](https://i.imgur.com/CkkBPzT.png)
+
+Displays a personalized welcome message upon successful login, and the user's account balances.
 
 <a name="transaction"/>
 
@@ -60,6 +69,8 @@
 ![Transaction](https://i.imgur.com/fb6ZqPF.png)
 
 ![TransactionBlocks](https://i.imgur.com/JO3His8.png)
+
+Allows users to view and add transactions, providing a comprehensive overview of their spending history.
 
 ### Transaction Registry
 
@@ -83,6 +94,8 @@
 
 ![Budget Blocks](https://i.imgur.com/lEdG73K.png)
 
+Allows a user to generate a customized budget chart based on their individual needs, facilitating effective budget management.
+
 ### Graph/OpenAPI Connection
 
 ![GraphOpenAIConnection](https://i.imgur.com/o9txUfO.png)
@@ -94,6 +107,8 @@
 ![Subscription](https://i.imgur.com/vLdxQZL.png)
 
 ![SubscriptionBlocks](https://i.imgur.com/e2A5Jy7.png)
+
+Manages recurring subscriptions, allowing users to add or delete existing subscriptions.
 
 ### Delete Subscription
 
@@ -115,6 +130,8 @@
 
 ![InsightBlocks](https://i.imgur.com/kKEszU9.png)
 
+Presents AI-driven insights and recommendations based on user data, allowing users to get answers to any budget/money management related questions.
+
 <a name="setting"/>
 
 ## Setting
@@ -123,6 +140,8 @@
 
 ![SettingBlocks](https://i.imgur.com/NxTVqTD.png)
 
+Enables users to manage account details.
+
 <a name="NPS"/>
 
 ## NPS
@@ -130,3 +149,5 @@
 ![NPS](https://i.imgur.com/CrtowkR.png)
 
 ![NPSBlocks](https://i.imgur.com/lYiiqAK.png)
+
+Allows users to provide feedback and rate their experience with Budget Buddy.
