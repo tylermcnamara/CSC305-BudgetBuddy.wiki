@@ -18,20 +18,24 @@
 
 ![Landing](https://i.imgur.com/XOYXuKD.png)
 
+![LandingBlocks](https://i.imgur.com/MUcfIyC.png)
+
 <a name="login"/>
 
 ## Login
 
 ![Login](https://i.imgur.com/lh4oyvY.png)
 
+![LoginBlocks](https://i.imgur.com/4H9kLyC.png)
+
 <a name="signup"/>
 
 ## Signup
 
-<a name="setup"/>
-
 ![Signup](https://i.imgur.com/xlXZWZP.png)
 
+![SignupBlocks](https://i.imgur.com/DTrTXgP.png)
+<a name="setup"/>
 
 ## Setup
 
@@ -39,15 +43,21 @@
 
 ![Setup](https://i.imgur.com/bw5Vr6U.png)
 
+![SetupBlocks](https://i.imgur.com/2r2Q7HT.png)
+
 ## Welcome
 
 ![Welcome](https://i.imgur.com/jjFY5VE.png)
+
+![WelcomeBlocks](https://i.imgur.com/CkkBPzT.png)
 
 <a name="transaction"/>
 
 ## Transaction
 
 ![Transaction](https://i.imgur.com/fb6ZqPF.png)
+
+![TransactionBlocks](https://i.imgur.com/gQS2f9t.png)
 
 <a name="budget"/>
 
@@ -57,17 +67,22 @@
 
 ![Budget Full](https://i.imgur.com/2l3quD4.png)
 
+![Budget Blocks](https://i.imgur.com/lEdG73K.png)
+
 <a name="subscription"/>
 
 ## Subscription
 
 ![Subscription](https://i.imgur.com/vLdxQZL.png)
 
+![SubscriptionBlocks](https://i.imgur.com/e2A5Jy7.png)
+
 <a name="insight"/>
 
 ## Insight
 
 ![Insight](https://i.imgur.com/Teww2jP.png)
+![InsightBlocks](https://i.imgur.com/kKEszU9.png)
 
 <a name="setting"/>
 
@@ -75,8 +90,11 @@
 
 ![Setting](https://i.imgur.com/INb3mpz.png)
 
+![SettingBlocks](https://i.imgur.com/NxTVqTD.png)
+
 <a name="NPS"/>
 
 ## NPS
 
 ![NPS](https://i.imgur.com/CrtowkR.png)
+![NPS](https://i.imgur.com/lYiiqAK.png)
