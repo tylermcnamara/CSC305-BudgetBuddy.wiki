@@ -58,3 +58,11 @@ The user profile contains essential information about each user, including perso
 * **nps:** Net Promoter Score, a measure of user satisfaction
 * **transaction:** Array of transaction objects
 * **subscription:** Array of subscription objects
+
+## Transaction and Subscription Fields
+* **number label:** Unique identifier for the transaction/subscription (auto-incremented)
+* **account:** Account charged in transaction
+* **amount:** Transaction amount (taken from account)
+* **date:** Date of transaction/subscription sign up date
+* **name:** Description or category of the transaction
+
