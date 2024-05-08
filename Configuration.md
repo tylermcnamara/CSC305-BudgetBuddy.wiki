@@ -97,4 +97,4 @@
 ## NPS
 
 ![NPS](https://i.imgur.com/CrtowkR.png)
-![NPS](https://i.imgur.com/lYiiqAK.png)
+![NPSBlocks](https://i.imgur.com/lYiiqAK.png)
