@@ -5,6 +5,8 @@
 3. <a href="#api">Web API Calls</a>
 3. <a href="#cloud">Cloud Functions</a>
 
+![FullStack](https://i.imgur.com/RWFvB7v.png)
+
 ## Project Stack Overview
 
 Budget Buddy utilizes a modern stack combining front-end design, back-end infrastructure, web API integration, and cloud functions to deliver its functionality efficiently. Here's a breakdown of the technologies and services used in each component:
