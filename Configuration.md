@@ -95,6 +95,18 @@
 
 ![SubscriptionBlocks](https://i.imgur.com/e2A5Jy7.png)
 
+### Delete Subscription
+
+![DeleteSubscription](https://i.imgur.com/fpveOxR.png)
+
+### Refresh Subscriptions
+
+![Refresh Subscriptions](https://i.imgur.com/X80GE57.png)
+
+### Input Subscriptions
+
+![Input Subscriptions](https://i.imgur.com/J1Hfq8w.png)
+
 <a name="insight"/>
 
 ## Insight
@@ -116,4 +128,5 @@
 ## NPS
 
 ![NPS](https://i.imgur.com/CrtowkR.png)
+
 ![NPSBlocks](https://i.imgur.com/lYiiqAK.png)
