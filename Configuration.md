@@ -61,6 +61,18 @@
 
 ![TransactionBlocks](https://i.imgur.com/JO3His8.png)
 
+### Transaction Registry
+
+![TransactionRegistry](https://i.imgur.com/AXi0xeM.png)
+
+### Payment Registry
+
+![PaymentRegistry](https://i.imgur.com/3edFoDb.png)
+
+### Whitespace Adjustment
+
+![WhitespaceAdjustment](https://i.imgur.com/0ishClt.png)
+
 <a name="budget"/>
 
 ## Budget
