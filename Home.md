@@ -41,11 +41,17 @@ For anyone looking for straightforward ways to enhance their budget tracking and
 
 Budget Buddy addresses common challenges faced by individuals striving to manage their finances effectively in today's dynamic world. Here are the core problems that Budget Buddy aims to solve:
 
-1. **Lack of Financial Awareness:** 
+### Lack of Financial Awareness
 
-2.
+Many people struggle with understanding where their money goes each month. Budget Buddy provides clear insights into spending patterns by categorizing transactions and presenting data in easy-to-understand formats, fostering financial awareness and informed decision-making.
 
-3.
+### Difficulty in Budgeting
+
+Creating and sticking to a budget can be daunting and time-consuming. Budget Buddy simplifies the budgeting process by offering AI-driven suggestions and customizable budgeting tools tailored to each user's financial goals and lifestyle.
+
+### Overwhelm with Subscription Management
+
+With numerous subscriptions and recurring payments, it's easy to lose track of expenses. Budget Buddy helps users stay on top of subscriptions, ensuring financial commitments are managed efficiently.
 
 <a name="how"/>
 
