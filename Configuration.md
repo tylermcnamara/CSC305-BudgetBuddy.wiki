@@ -60,7 +60,11 @@ Prompts users to setup their account and collect information about them. Users m
 
 ![WelcomeBlocks](https://i.imgur.com/CkkBPzT.png)
 
-Displays a personalized welcome message upon successful login, and the user's account balances.
+Displays a personalized welcome message upon successful login, and the user's account balances, including the value of their checkings account, their savings account, and the total, which is the collated form of checking and savings.
+
+![plugIn](https://i.imgur.com/TapBoAm.png)
+
+This block sets the values of the labels of total, checkings, and savings to the values stored and updates the cloud for every time the user logs into the app.
 
 <a name="transaction"/>
 
@@ -76,7 +80,11 @@ Allows users to view and add transactions, providing a comprehensive overview of
 
 ![TransactionRegistry](https://i.imgur.com/AXi0xeM.png)
 
-Registering a transaction is done through inputs from the user, and communication/additions to the database. When a user clicks on the button to input a transaction, and enters the amount, category, date, and account of the transaction, the transaction is ready to be added. Upon the click of the enter transaction button, the amount of the transaction is subtracted from the chosen account, and the transaction data is sent to the database packed as an object tied to the user ID of the user. This object is labeled by a number that is 1 larger than the amount of logged transactions, and the number of logged transactions is updated. Once the transaction is added to the database, a function called update transactions is called, which adds all unadded transitions to the list of transactions within the app. 
+Registering a transaction is done through inputs from the user, and communication/additions to the database. When a user clicks on the button to input a transaction, and enters the amount, category, date, and account of the transaction, the transaction is ready to be added.
+
+Upon the click of the enter transaction button, the amount of the transaction is subtracted from the chosen account, and the transaction data is sent to the database packed as an object tied to the user ID of the user.
+
+This object is labeled by a number that is 1 larger than the amount of logged transactions, and the number of logged transactions is updated. Once the transaction is added to the database, a function called update transactions is called, which adds all unadded transitions to the list of transactions within the app. 
 
 ### Payment Registry
 
@@ -90,7 +98,11 @@ Registering a payment is completed in a process nearly identical to registering 
 
 <a name="budget"/>
 
-In order to account for the differing character length of categories, whitespace adjustment must be made in the printing of the list of transactions in order for it to stay consistent. The whitespace adjustment function has a differing whitespace length for each category, ensuring that transaction amounts displayed under the amount column will always be lined up. 
+In order to account for the differing character length of categories, whitespace adjustment must be made in the printing of the list of transactions in order for it to stay consistent.
+
+The whitespace adjustment function has a differing whitespace length for each category, ensuring that transaction amounts displayed under the amount column will always be lined up. 
+
+The solution is not perfect--whitespaces are uneven, and can change formatting based on the dimensions of the user's screen--but keeping them all in one row was table, as when values were split across multiple tables, transactions became hard to track.
 
 ## Budget
 
@@ -106,7 +118,9 @@ Allows a user to generate a customized budget chart based on their individual ne
 
 ![GraphOpenAIConnection](https://i.imgur.com/o9txUfO.png)
 
-The generation of a graph is done through the combination of both integrated APIs. After a user inputs their specifications for the generated graph, which is stored as separate strings, a chat GPT call is made to generate a response in a specific format. Through the combination of these specifications, and an engineered prompt that details the required format of the chart API call, chat GPT generate a custom budget and formats it into a URL API call. This call is then made and returned as a png, then displayed in the app.
+The generation of a graph is done through the combination of both integrated APIs. After a user inputs their specifications for the generated graph, which is stored as separate strings, a ChatGPT call is made to generate a response in a specific format.
+
+Through the combination of these specifications, and an engineered prompt that details the required format of the chart API call, ChatGPT generates a custom budget and formats it into a URL API call. This call is then made and returned as a png, then displayed in the app.
 
 <a name="subscription"/>
 
@@ -122,11 +136,15 @@ Manages recurring subscriptions, allowing users to add or delete existing subscr
 
 ![DeleteSubscription](https://i.imgur.com/EFjCr6Y.png)
 
-Deleting a subscription is done through the removal of an object from a user's subscription list. The option to remove a subscription starts with a user traversing a dropdown list containing all of the user's active subscriptions. Once a subscription has been selected, the delete subscription function will iterate through all of the existing subscriptions until a matching subscription has been found. Once found, the object data is converted to null values, wiping the data from the database.
+The deletion a subscription is done through the removal of an object from a user's subscription list. The option to remove a subscription starts with a user traversing a dropdown list containing all of the user's active subscriptions. 
+
+Once a subscription has been selected, the delete subscription function will iterate through all of the existing subscriptions until a matching subscription has been found. Once found, the object data is converted to null values, wiping the data from the database. 
 
 ### Refresh Subscriptions
 
-Refreshing a subscription, aka charging for a subscription, is done through the use of a cloud function. Upon starting the app, an API call is made for all existing subscriptions. If this call returns a value larger than or equal to 0, then 30 days have passed and the subscription needs to be charged. If true, a transaction is then made for the subscription, and the transaction is stored and displayed on the transaction page.
+Refreshing a subscription, aka charging for a subscription, is done through the use of a cloud function. Upon starting the app, an API call is made for all existing subscriptions. 
+
+If this call returns a value larger than or equal to 0, then 30 days have passed and the subscription needs to be charged. If true, a transaction is then made for the subscription, and the transaction is stored and displayed on the transaction page.
 
 ![Refresh Subscriptions](https://i.imgur.com/X80GE57.png)
 
@@ -134,7 +152,10 @@ Refreshing a subscription, aka charging for a subscription, is done through the 
 
 ![Input Subscriptions](https://i.imgur.com/J1Hfq8w.png)
 
-Inputting Subscriptions is done through a very similar process as entering a transaction. Once a user specifies the monthly amount, name of the subscription, start date, and the account to be charged, the subscription is ready to entered. Like a transaction, once the enter subscription button is pressed, the data is sent to the database as an object under the user ID, and the list of subscriptions is refreshed to display the new subscription. 
+Inputting Subscriptions is done through a very similar process as entering a transaction. Once a user specifies the monthly amount, name of the subscription, start date, and the account to be charged, the subscription is ready to entered.
+
+Like a transaction, once the enter subscription button is pressed, the data is sent to the database as a cloud variable object under the user ID, and the list of subscriptions is refreshed to display the new subscription via the update subscriptions block. 
+
 
 <a name="insight"/>
 
