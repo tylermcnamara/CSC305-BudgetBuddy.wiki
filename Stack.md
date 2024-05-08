@@ -25,7 +25,7 @@ Thunkable enables rapid prototyping and development of mobile interfaces, allowi
 
 The back-end of the database of Budget Buddy is powered by Google Firebase, leveraging its NoSQL Firebase Realtime Database to store user data in the form of JSON objects. Firebase provides real-time data synchronization, authentication, and cloud storage, enabling scalable and reliable back-end operations for the Budget Buddy application.
 
-The back-end of the website makes use of Github Pages and Github Web Server to host the HTML and CSS. The back-end of the app includes web-server application calls to both the OpenAI API, based off ChatGPT 3.0, to power our AI insights and chat features, as well as to build our budget graphs, which we prompt to build a budget based off the format of QuickChart API's budget building code.
+The back-end of the website makes use of Github Pages and Github Web Server to host the HTML and CSS. The back-end of the app includes web-server application calls to both the OpenAI API, based off ChatGPT 3.0, to power our AI insights and chat features, as well as to build our budget graphs, which interfaces with QuickChart API's budget building features.
 
 <a name="api"/>
 
