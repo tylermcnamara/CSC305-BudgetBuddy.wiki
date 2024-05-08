@@ -97,7 +97,7 @@
 
 ### Delete Subscription
 
-![DeleteSubscription](https://i.imgur.com/fpveOxR.png)
+![DeleteSubscription](https://i.imgur.com/EFjCr6Y.png)
 
 ### Refresh Subscriptions
 
