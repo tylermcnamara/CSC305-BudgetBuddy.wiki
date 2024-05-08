@@ -59,6 +59,8 @@ The user profile contains essential information about each user, including perso
 
 <a name="profields"/>
 
+![ProfileFields](https://i.imgur.com/tRDz31U.png)
+
 ## Profile Fields
 * **name:** User's full name
 * **phoneNumber:** User's phone number
@@ -73,6 +75,8 @@ The user profile contains essential information about each user, including perso
 * **subscription:** Array of subscription objects
 
 <a name="Transfields"/>
+
+![TransactionFields](https://i.imgur.com/Pl1yXg3.png)
 
 ## Transaction Fields
 * **number label:** Unique identifier for the transaction/subscription (auto-incremented)
