@@ -83,7 +83,7 @@
 
 ![Budget Blocks](https://i.imgur.com/lEdG73K.png)
 
-# Graph/OpenAPI Connection
+### Graph/OpenAPI Connection
 
 ![GraphOpenAIConnection](https://i.imgur.com/o9txUfO.png)
 
