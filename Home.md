@@ -1,6 +1,6 @@
-Welcome to the CSC305-BudgetBuddy wiki!
+![Budget Buddy Logo](https://i.imgur.com/egIw0qI.png)
 
-Introducing Budget Buddy: the premiere OpenAI-powered budgeting software.
+Welcome to the CSC305-BudgetBuddy wiki!
 
 ## Contents
 1. <a href="#intro">What is Budget Buddy?</a>
@@ -12,6 +12,7 @@ Introducing Budget Buddy: the premiere OpenAI-powered budgeting software.
 
 ## What is Budget Buddy?
 
+Introducing Budget Buddy: the premiere OpenAI-powered budgeting software.
 
 <a name="who"/>
 
