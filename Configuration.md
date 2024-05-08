@@ -26,7 +26,7 @@
 
 ![Login](https://i.imgur.com/lh4oyvY.png)
 
-![LoginBlocks](https://i.imgur.com/4H9kLyC.png)
+![LoginBlocks](https://i.imgur.com/yPcMB4m.png)
 
 <a name="signup"/>
 
@@ -35,6 +35,8 @@
 ![Signup](https://i.imgur.com/xlXZWZP.png)
 
 ![SignupBlocks](https://i.imgur.com/DTrTXgP.png)
+
+
 <a name="setup"/>
 
 ## Setup
