@@ -5,8 +5,7 @@ Welcome to the CSC305-BudgetBuddy wiki!
 ## Contents
 1. <a href="#intro">What is Budget Buddy?</a>
 2. <a href="#who">Who is Budget Buddy For?</a>
-3. <a href="#problem">What Problem Does Budget Buddy Solve?</a>
-3. <a href="#how">How Does Budget Buddy Solve Those Problems?</a>
+3. <a href="#problem">What Problems Do Budget Buddy Solve?</a>
 
 <a name="intro"/>
 
@@ -37,7 +36,7 @@ For anyone looking for straightforward ways to enhance their budget tracking and
 
 <a name="problem"/>
 
-## What Problem Does Budget Buddy Solve?
+## What Problems Do Budget Buddy Solve?
 
 Budget Buddy addresses common challenges faced by individuals striving to manage their finances effectively in today's dynamic world. Here are the core problems that Budget Buddy aims to solve:
 
@@ -52,9 +51,3 @@ Creating and sticking to a budget can be daunting and time-consuming. Budget Bud
 ### Overwhelm with Subscription Management
 
 With numerous subscriptions and recurring payments, it's easy to lose track of expenses. Budget Buddy helps users stay on top of subscriptions, ensuring financial commitments are managed efficiently.
-
-<a name="how"/>
-
-## How Does Budget Buddy Solve Those Problems?
-
-Budget Buddy integrates OpenAI API.
