@@ -144,11 +144,11 @@ Once a subscription has been selected, the delete subscription function will ite
 
 ### Refresh Subscriptions
 
-Refreshing a subscription, aka charging for a subscription, is done through the use of a cloud function. Upon starting the app, an API call is made for all existing subscriptions. 
-
-If this call returns a value larger than or equal to 0, then 30 days have passed and the subscription needs to be charged. If true, a transaction is then made for the subscription, and the transaction is stored and displayed on the transaction page.
-
 ![Refresh Subscriptions](https://i.imgur.com/X80GE57.png)
+
+Updating subscriptions is called upon the deletion or addition of a subscription. The function loops through all existing subs according to a subscription tracking counter, and upon locating a subscription that exists (with a name, date, and amount), the function adds it to the display list.
+
+The function also lists all existing subscriptions in the account3 list, which stores the name of all existing subscriptions (save for duplicate names) to keep a record of subscriptions by name in the app for certain functions, like input subscriptions (checking against duplicates).
 
 ### Input Subscriptions
 
