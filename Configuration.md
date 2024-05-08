@@ -30,7 +30,7 @@ The initial screen that welcomes users, encouraging them to log in or sign up.
 
 ![LoginBlocks](https://i.imgur.com/yPcMB4m.png)
 
-Enables existing users to authenticate and access their accounts securely by entering their credentials
+Enables existing users to authenticate and access their accounts securely by entering their credentials.
 
 <a name="signup"/>
 
