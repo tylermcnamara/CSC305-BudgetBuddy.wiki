@@ -6,7 +6,7 @@ Budget Buddy is hosted on Firebase and utilizes a NoSQL database to store user-s
 
 The user profile contains essential information about each user, including personal details and financial metrics:
 
-```json
+```
 {
   "<user_id>": {
     "name": "John Doe",
@@ -44,7 +44,7 @@ The user profile contains essential information about each user, including perso
     ]
   }
 }
-'''json
+'''
 
 ## User Profile Fields
 * **name:** User's full name
