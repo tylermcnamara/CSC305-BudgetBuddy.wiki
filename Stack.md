@@ -5,24 +5,35 @@
 3. <a href="#api">Web API Calls</a>
 3. <a href="#cloud">Cloud Functions</a>
 
+## Project Stack Overview
+
+Budget Buddy utilizes a modern stack combining front-end design, back-end infrastructure, web API integration, and cloud functions to deliver its functionality efficiently. Here's a breakdown of the technologies and services used in each component:
+
 <a name="frontend"/>
 
 ## Front-End Design
 
+Budget Buddy's front-end was developed using Thunkable, a UI prototyping tool that utilizes block-based coding and compiles to React Native. Thunkable enables rapid prototyping and development of mobile interfaces, allowing for the creation of intuitive user interactions and a seamless user experience in a short period of time. 
 
 <a name="backend"/>
 
 ## Back-End Design
 
-
+The back-end infrastructure of Budget Buddy is powered by Firebase, leveraging its NoSQL database to store user data in the form of JSON objects. Firebase provides real-time data synchronization, authentication, and cloud storage, enabling scalable and reliable back-end operations for the Budget Buddy application.
 
 <a name="api"/>
 
 ## Web API Calls
 
+Budget Buddy integrates with two external web APIs to enhance its functionality:
 
+* **QuickChart.io:** Used to generate customized charts (e.g. pie charts, bar charts) for visualizing budget breakdowns based on user data
+* **OpenAI's Gpt-3.5:** Integrated for AI-driven budgeting tips and personalized financial guidance. the GPT-3.5 model responds to budgeting-related queries, providing valuable insights and recommendations to users
 
 <a name="cloud"/>
 
 ## Cloud Functions
 
+Budget Buddy incorporates a singular cloud function for the automation of subscription renewal:
+
+* **Subscription Renewal Check:** A cloud function is used to calculate if a subscription has reached or passed the 30-day mark for renewal. This function triggers upon the opening of the app, iterating through all existing subscriptions tied to active user
