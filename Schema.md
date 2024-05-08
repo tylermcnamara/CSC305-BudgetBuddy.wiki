@@ -10,7 +10,7 @@ The user profile contains essential information about each user, including perso
 {
   "<user_id>": {
     "name": "John Doe",
-    "phoneNumber": "+1234567890",
+    "phoneNumber": "1234567890",
     "email": "johndoe@example.com",
     "image": "https://example.com/profile.jpg",
     "income": 50000,
@@ -18,7 +18,7 @@ The user profile contains essential information about each user, including perso
     "saving": 10000,
     "total": 12500,
     "nps": 8.5,
-    "transactions": [
+    "transaction": [
       "1": {
         "account": "checking",
         "amount": 50,
@@ -33,5 +33,28 @@ The user profile contains essential information about each user, including perso
       },
       // Additional transactions...
     ]
+    "subscription": [
+      "1": {
+        "account": "checking",
+        "amount": 20,
+        "date": "May 5, 2024",
+        "name": "Netflix"
+      },
+      // Additional subscriptions...
+    ]
   }
 }
+'''
+
+## User Profile Fields
+* **name:** User's full name
+* **phoneNumber:** User's phone number
+* **email:** User's email address
+* **image:** URL of the user's profile picture
+* **income:** User's annual income
+* **checking:** Current balance in the checking account
+* **saving:** Current balance in the savings account
+* **total:** Combined balance of all accounts
+* **nps:** Net Promoter Score, a measure of user satisfaction
+* **transaction:** Array of transaction objects
+* **subscription:** Array of subscription objects
