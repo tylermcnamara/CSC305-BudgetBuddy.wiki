@@ -44,7 +44,6 @@ The user profile contains essential information about each user, including perso
     ]
   }
 }
-'''
 
 ## User Profile Fields
 * **name:** User's full name
