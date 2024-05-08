@@ -59,29 +59,31 @@ The user profile contains essential information about each user, including perso
 
 <a name="profields"/>
 
+## Profile Fields
+
 ![ProfileFields](https://i.imgur.com/tRDz31U.png)
 
-## Profile Fields
-* **name:** User's full name
-* **phoneNumber:** User's phone number
-* **email:** User's email address
-* **image:** URL of the user's profile picture
-* **income:** User's annual income
-* **checking:** Current balance in the checking account
-* **saving:** Current balance in the savings account
-* **total:** Combined balance of all accounts
-* **nps:** Net Promoter Score, a measure of user satisfaction
-* **transaction:** Array of transaction objects
-* **subscription:** Array of subscription objects
+* **name:** The user's full name
+* **phoneNumber:** The use's phone number
+* **email:** The use's email address
+* **image:** The URL of the user's profile picture
+* **income:** The user's annual income
+* **checking:** The current balance in the checking account
+* **saving:** The current balance in the savings account
+* **total:** The combined balance of all accounts
+* **nps:** The Net Promoter Score, a measure of user satisfaction
+* **transaction:** The array of transaction objects
+* **subscription:** The array of subscription objects
 
 <a name="Transfields"/>
 
+## Transaction Fields
+
 ![TransactionFields](https://i.imgur.com/Pl1yXg3.png)
 
-## Transaction Fields
-* **number label:** Unique identifier for the transaction/subscription (auto-incremented)
-* **account:** Account charged in transaction
-* **amount:** Transaction amount (taken from account)
-* **date:** Date of transaction/subscription sign up date
-* **name:** Description or category of the transaction
+* **number label:** The unique identifier for the transaction/subscription (auto-incremented)
+* **account:** The account charged in transaction
+* **amount:** The transaction amount (taken from account)
+* **date:** The date of transaction/subscription sign up date
+* **name:** The description or category of the transaction
 
