@@ -158,7 +158,6 @@ Inputting Subscriptions is done through a very similar process as entering a tra
 
 Like a transaction, once the enter subscription button is pressed, the data is sent to the database as a cloud variable object under the user ID, and the list of subscriptions is refreshed to display the new subscription via the update subscriptions block. 
 
-
 <a name="insight"/>
 
 ## Insight
@@ -167,7 +166,7 @@ Like a transaction, once the enter subscription button is pressed, the data is s
 
 ![InsightBlocks](https://i.imgur.com/kKEszU9.png)
 
-Presents AI-driven insights and recommendations based on user data, allowing users to get answers to any budget/money management related questions.
+Presents AI-driven insights and recommendations based on user data, allowing users to get answers to any budget/money management related questions. The tips tab posts regular tips relevant to budgeting and the question tab allows for user input questions.
 
 <a name="setting"/>
 
@@ -177,7 +176,7 @@ Presents AI-driven insights and recommendations based on user data, allowing use
 
 ![SettingBlocks](https://i.imgur.com/NxTVqTD.png)
 
-Enables users to manage account details.
+Enables users to manage account details, including updating their name, phone number, and profile picture, which are summarily updated in the Firebase NoSQL database as necessary.
 
 <a name="NPS"/>
 
