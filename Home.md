@@ -14,12 +14,12 @@ Welcome to the CSC305-BudgetBuddy wiki!
 
 Introducing Budget Buddy: the premiere OpenAI-powered budgeting software. Budget Buddy is a comprehensive budgeting app designed to help users manage their finances easily, and effectively. Budget Buddy combines transaction tracking, subscription management, and AI-driven budgeting assistance to empower users in their financial journey.
 
-**Key Features: **
+**Key Features:**
 
-* **Transaction Tracking: ** Users can log and categorize their transactions to track their spending habits.
-* **Subscription Management: ** Users can keep track of recurring payments and subscriptions to better manage ongoing expenses.
-* **AI-Powered Budgeting: ** Budget Buddy leverage OpenAI's ChatGPT 3.5 model to provide personalized budgeting tips and recommendations.
-* **Interactive Charts: ** Utilizing QuickChart.io API, Budget Buddy generates personalized pie charts or bar charts to visualize budget breakdowns on daily, weekly, or monthly bases.
+* **Transaction Tracking:** Users can log and categorize their transactions to track their spending habits.
+* **Subscription Management:** Users can keep track of recurring payments and subscriptions to better manage ongoing expenses.
+* **AI-Powered Budgeting:** Budget Buddy leverage OpenAI's ChatGPT 3.5 model to provide personalized budgeting tips and recommendations.
+* **Interactive Charts:** Utilizing QuickChart.io API, Budget Buddy generates personalized pie charts or bar charts to visualize budget breakdowns on daily, weekly, or monthly bases.
 
 
 
