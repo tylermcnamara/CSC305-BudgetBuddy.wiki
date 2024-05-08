@@ -62,6 +62,8 @@ Prompts users to setup their account and collect information about them. Users m
 
 Displays a personalized welcome message upon successful login, and the user's account balances, including the value of their checkings account, their savings account, and the total, which is the collated form of checking and savings.
 
+### Welcome Value Update
+
 ![plugIn](https://i.imgur.com/TapBoAm.png)
 
 This block sets the values of the labels of total, checkings, and savings to the values stored and updates the cloud for every time the user logs into the app.
