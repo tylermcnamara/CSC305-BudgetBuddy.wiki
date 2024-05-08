@@ -21,8 +21,6 @@ Introducing Budget Buddy: the premiere OpenAI-powered budgeting software. Budget
 * **AI-Powered Budgeting:** Budget Buddy leverage OpenAI's ChatGPT 3.5 model to provide personalized budgeting tips and recommendations.
 * **Interactive Charts:** Utilizing QuickChart.io API, Budget Buddy generates personalized pie charts or bar charts to visualize budget breakdowns on daily, weekly, or monthly bases.
 
-
-
 <a name="who"/>
 
 ## Who is Budget Buddy For?
