@@ -1,6 +1,6 @@
 
 ## Contents
-1. <a href="#thunkD">thunkD</a>
+1. <a href="#thunkD">ThunkD Version Control</a>
 
 <a name="thunkD"/>
 
