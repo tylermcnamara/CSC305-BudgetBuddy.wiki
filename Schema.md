@@ -31,7 +31,7 @@ The user profile contains essential information about each user, including perso
         "date": "May 7th, 2024",
         "name": "medical"
       },
-      # Additional transactions...
+      // Additional transactions...
     ]
     "subscription": [
       "1": {
@@ -40,10 +40,11 @@ The user profile contains essential information about each user, including perso
         "date": "May 5, 2024",
         "name": "Netflix"
       },
-      # Additional subscriptions...
+      // Additional subscriptions...
     ]
   }
 }
+'''json
 
 ## User Profile Fields
 * **name:** User's full name
