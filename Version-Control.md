@@ -6,6 +6,10 @@
 
 ## ThunkD Version Control
 
-We utilized Thunkd as our primary tool for version control. Thunkd enables our team to manage changes to our project codebase effectively, ensuring that all team members are synchronized and can contribute without conflicts. Click [here](https://github.com/SupurCalvinHiggins/thunkd) to read more about this. 
+We utilized Thunkd as our primary tool for version control.
 
-In addition this we followed [these](https://drive.google.com/file/d/1qCOIPtYT_pWBL2uNTy9GP9RoyreewHxm/view?usp=sharing) specific steps and guidelines/.
+Thunkd enables our team to manage changes to our project codebase effectively, ensuring that all team members are synchronized and can contribute without conflicts.
+
+Click [here](https://github.com/SupurCalvinHiggins/thunkd) to read more about this. 
+
+In addition this we followed [these](https://drive.google.com/file/d/1qCOIPtYT_pWBL2uNTy9GP9RoyreewHxm/view?usp=sharing) specific steps and guidelines.
